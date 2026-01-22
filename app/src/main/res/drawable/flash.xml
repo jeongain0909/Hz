@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="35dp"
+    android:height="35dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 손전등 머리(상단) -->
+    <path
+        android:fillColor="#8A8A8A"
+        android:pathData="M7,4 L17,4 L17,7 L7,7 Z" />
+
+    <!-- 손전등 몸통(중앙) -->
+    <path
+        android:fillColor="#8A8A8A"
+        android:pathData="M9,7 L15,7 L15,19 C15,20.105 14.105,21 13,21 L11,21 C9.895,21 9,20.105 9,19 Z" />
+
+    <!-- 전원 버튼(측면) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M11,11 L13,11 L13,13 L11,13 Z" />
+
+    <!-- 발광부 하이라이트(머리 아랫부분 얇은 띠) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.25"
+        android:pathData="M7,7 L17,7 L17,7.6 L7,7.6 Z" />
+
+    <!-- 빛 퍼짐(오른쪽 바깥쪽) -->
+    <path
+        android:fillColor="#8A8A8A"
+        android:fillAlpha="0.9"
+        android:pathData="M19.5,6.25 L22,5.5 L22,6.5 L19.5,7.25 Z" />
+
+    <path
+        android:fillColor="#8A8A8A"
+        android:fillAlpha="0.7"
+        android:pathData="M19.5,8.75 L22,8 L22,9 L19.5,9.75 Z" />
+
+    <path
+        android:fillColor="#8A8A8A"
+        android:fillAlpha="0.5"
+        android:pathData="M19.5,11.25 L22,10.5 L22,11.5 L19.5,12.25 Z" />
+
+</vector>

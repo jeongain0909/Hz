@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 말풍선 본체 + 꼬리 -->
+    <!-- 형태: 상자(H:4~20, V:4~14) + 왼쪽 하단 꼬리(12->9,17->9,14) -->
+    <path
+        android:fillColor="#8A8A8A"
+        android:fillType="nonZero"
+        android:pathData="M4,4 H20 V14 H12 L9,17 V14 H4 Z" />
+
+    <!-- 메시지 텍스트 라인 (3줄) -->
+    <!-- 1줄 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.95"
+        android:pathData="M6,7 H18 V8 H6 Z" />
+    <!-- 2줄 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M6,10 H14 V11 H6 Z" />
+    <!-- 3줄 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M6,12.5 H12 V13.5 H6 Z" />
+</vector>

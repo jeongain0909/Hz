@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 본체 -->
+    <path
+        android:fillColor="#8A8A8A"
+        android:pathData="M7,2h10a2,2 0 0 1 2,2v16a2,2 0 0 1 -2,2H7a2,2 0 0 1 -2,-2V4a2,2 0 0 1 2,-2zM7,4v16h10V4H7z" />
+
+    <!-- 화면 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M8,5h8v13H8z" />
+
+    <!-- 홈버튼 -->
+    <path
+        android:fillColor="#8A8A8A"
+        android:pathData="M11,19h2v1h-2z" />
+</vector>

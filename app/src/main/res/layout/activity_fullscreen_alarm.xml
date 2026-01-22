@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fullscreen_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF0000"
+    android:animateLayoutChanges="true"
+
+    tools:context=".ui.alert.FullScreenAlarmActivity">
+
+    <!-- 배경 점멸 애니메이션용 오버레이 -->
+    <View
+        android:id="@+id/flash_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FF0000" />
+
+    <!-- 중앙 경고 메시지 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <ImageView
+            android:id="@+id/icon_alert"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_warning"
+            android:backgroundTint="@color/white"
+            android:contentDescription="경고 아이콘" />
+
+        <TextView
+            android:id="@+id/text_message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="위험 발생! 긴급 대피가 필요합니다."
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/ltkaraoke_semibold" />
+
+    </LinearLayout>
+
+    <!-- 닫기 버튼 (우측 상단) -->
+    <ImageButton
+        android:id="@+id/btn_close"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_close"
+        android:contentDescription="닫기"
+        android:backgroundTint="@color/white" />
+
+</FrameLayout>

@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fitsSystemWindows="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/top_app_bar"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/image_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:contentDescription="뒤로가기"
+            android:padding="12dp"
+            android:src="@drawable/back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/black" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ltkaraoke_semibold"
+            android:text="서비스 정보"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/top_app_bar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:text="앱 사용 가이드"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:text="앱 주요 기능"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:text="• 실시간 소리 감지 및 알림\n• 예측 기능(소리 분석)\n• 사용자 브리핑 요약" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:text="앱 사용 방법"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:text="• 프로필 설정/알림 허용 설정\n• 백그라운드 모드에서 작동 방식" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:text="자주 묻는 질문"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:text="Q. 앱은 어떻게 소리를 감지하나요?\nA. 기기 마이크를 통해 실시간으로 소리를 분석하며, 학습된 모델을 기반으로 위험 소음을 분류합니다." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:text="Q. 백그라운드에서도 작동하나요?\nA. 네, 백그라운드에서도 소리를 감지할 수 있도록 설계되어 있으며, 알림을 통해 알려드립니다." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:text="Q. 개인 정보는 안전한가요?\nA. 네, 모든 음성은 기기 내에서 처리되며, 서버로 전송되지 않습니다." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:text="Q. 소리 감지가 잘 안 되는 것 같아요.\nA. 마이크 권한이 허용되어 있는지, 기기가 멀리 있지 않은지 확인해주세요." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:text="Q. 알림을 받지 못했어요.\nA. 알림 권한이 허용되어 있는지, 배터리 최적화 대상이 아닌지 확인해주세요." />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:text="앱 버전 정보"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:text="앱 이름 : Hz+\n버전 : v1.0.0\n빌드 날짜 : 2025.07.24\n제작자 : RUSH\n문의 : rush2025@naver.com" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

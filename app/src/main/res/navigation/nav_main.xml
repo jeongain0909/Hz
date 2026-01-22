@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/dashboardFragment">
+
+    <!-- 🏠 홈 화면 -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.rush_hz_plus.ui.main.DashboardFragment"
+        android:label="DashboardFragment">
+        <action
+            android:id="@+id/action_dashboard_to_alarm"
+            app:destination="@id/alarmFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_userMenu"
+            app:destination="@id/userMenuFragment" />
+    </fragment>
+
+    <!-- 🔔 알림 기록  -->
+    <fragment
+        android:id="@+id/alarmFragment"
+        android:name="com.example.rush_hz_plus.ui.alert.AlarmFragment"
+        android:label="AlarmFragment" />
+
+    <!-- 👤 유저 메뉴 -->
+    <fragment
+        android:id="@+id/userMenuFragment"
+        android:name="com.example.rush_hz_plus.ui.menu.UserMenuFragment"
+        android:label="UserMenuFragment">
+        <action
+            android:id="@+id/action_userMenu_to_myInfo"
+            app:destination="@id/myInfoFragment" />
+        <action
+            android:id="@+id/action_userMenu_to_serviceInfo"
+            app:destination="@id/serviceInfoFragment" />
+        <action
+            android:id="@+id/action_userMenu_to_emergencyContact"
+            app:destination="@id/emergencyContactFragment" />
+        <!-- 진동 예시로 이동 -->
+        <action
+            android:id="@+id/action_userMenu_to_vibrationDemo"
+            app:destination="@id/vibrationDemoFragment" />
+        <!-- 플래시 예시로 이동 -->
+        <action
+            android:id="@+id/action_userMenu_to_flashDemo"
+            app:destination="@id/flashDemoFragment" />
+        <!-- 자동 메시지 설정으로 이동 -->
+        <action
+            android:id="@+id/action_userMenu_to_autoMessageSetting"
+            app:destination="@id/autoMessageSettingFragment" />
+        <!-- 로그인 화면으로 이동 -->
+        <action
+            android:id="@+id/action_userMenu_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_main"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <!-- 프로필 (기획: ProfileFragment) -->
+    <fragment
+        android:id="@+id/myInfoFragment"
+        android:name="com.example.rush_hz_plus.ui.menu.MyInfoFragment"
+        android:label="MyInfoFragment" />
+
+    <!-- 서비스 정보 -->
+    <fragment
+        android:id="@+id/serviceInfoFragment"
+        android:name="com.example.rush_hz_plus.ui.menu.ServiceInfoFragment"
+        android:label="ServiceInfoFragment" />
+
+    <!-- 📞 긴급 연락처 목록 (기획: ContactListFragment) -->
+    <fragment
+        android:id="@+id/emergencyContactFragment"
+        android:name="com.example.rush_hz_plus.ui.contact.EmergencyContactFragment"
+        android:label="EmergencyContactFragment">
+        <action
+            android:id="@+id/action_emergencyContact_to_addContact"
+            app:destination="@id/addContactFragment" />
+        <action
+            android:id="@+id/action_emergencyContact_to_autoMessageSetting"
+            app:destination="@id/autoMessageSettingFragment" />
+    </fragment>
+
+    <!-- 연락처 등록 (기획: ContactRegisterFragment) -->
+    <fragment
+        android:id="@+id/addContactFragment"
+        android:name="com.example.rush_hz_plus.ui.contact.AddContactFragment"
+        android:label="보호자 추가/수정">
+
+        <argument
+            android:name="guardian"
+            app:argType="com.example.rush_hz_plus.ui.contact.GuardianDisplayInfo"
+            app:nullable="true"
+            android:defaultValue="@null" />
+
+        <action
+            android:id="@+id/action_addContact_to_emergencyContact"
+            app:destination="@id/emergencyContactFragment" />
+    </fragment>
+
+    <!-- 자동 메시지 목록 (기획: AutoMessageListFragment) -->
+    <fragment
+        android:id="@+id/autoMessageSettingFragment"
+        android:name="com.example.rush_hz_plus.ui.contact.AutoMessageSettingFragment"
+        android:label="AutoMessageSettingFragment">
+        <action
+            android:id="@+id/action_autoMessageSetting_to_addMessage"
+            app:destination="@id/addMessageFragment" />
+    </fragment>
+
+    <!-- 자동 메시지 등록 (기획: AutoMessageRegisterFragment) -->
+    <fragment
+        android:id="@+id/addMessageFragment"
+        android:name="com.example.rush_hz_plus.ui.contact.AddMessageFragment"
+        android:label="AddMessageFragment" />
+
+    <fragment
+        android:id="@+id/vibrationDemoFragment"
+        android:name="com.example.rush_hz_plus.ui.settings.VibrationDemoFragment"
+        android:label="VibrationDemoFragment" />
+
+    <fragment
+        android:id="@+id/flashDemoFragment"
+        android:name="com.example.rush_hz_plus.ui.settings.FlashDemoFragment"
+        android:label="FlashDemoFragment" />
+
+</navigation>

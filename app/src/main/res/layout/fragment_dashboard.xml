@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="5dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="100dp">
+
+        <TextView
+            android:id="@+id/text_logo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/ltkaraoke_semibold"
+            android:text="Hz+"
+            android:textColor="#000000"
+            android:textSize="30sp"
+            android:paddingStart="12dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:id="@+id/image_alarm"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:contentDescription="알람"
+                android:scaleType="centerCrop"
+                android:src="@drawable/alarm"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:text="알림"
+                android:textColor="#000000"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:id="@+id/image_profile"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:src="@drawable/user"
+                android:contentDescription="프로필"
+                android:background="@drawable/circle_white"
+                android:scaleType="centerCrop"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="사용자 설정"
+                android:textSize="11sp"
+                android:textColor="#000000"
+                android:fontFamily="@font/ltkaraoke_light" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/dashboard_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <!-- ScrollView는 하나의 직접 자식만 허용 -->
+        <LinearLayout
+            android:id="@+id/dashboard_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/white_circle_with_border"
+                android:layout_width="225dp"
+                android:layout_height="225dp"
+                android:gravity="center"
+                android:background="@drawable/white_circle_with_border"
+                android:textSize="90sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/text_alarm_time"
+                app:layout_constraintBottom_toTopOf="@+id/divider_line" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="24dp">
+
+                <View
+                    android:id="@+id/green_circle_view"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="@drawable/green_circle" />
+
+                <TextView
+                    android:id="@+id/safety_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="안전"
+                    android:fontFamily="@font/ltkaraoke_light"
+                    android:textSize="24sp"
+                    android:textColor="#000000"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/text_log"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="30dp"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:gravity="center_horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="음성 변환 (ex.지하철 음성)"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <!-- HorizontalScrollView도 dashboard_container 내부에 포함 -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="30dp"
+                android:scrollbars="none"
+                tools:ignore="UselessLeaf" />
+
+            <!-- 토글 버튼도 dashboard_container 내부에 포함 -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:gravity="center_horizontal">
+
+                <Button
+                    android:id="@+id/toggle_monitoring_button"
+                    android:layout_width="200dp"
+                    android:layout_height="48dp"
+                    android:text="@string/start_monitoring"
+                    android:fontFamily="@font/ltkaraoke_semibold"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="@color/black"
+                    android:contentDescription="위험 소리 감지 시작" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

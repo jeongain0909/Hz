@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="level1_yellow">#FFEB3B</color>
+    <color name="level2_orange">#FF9800</color>
+    <color name="level3_red">#F44336</color>
+
+    <color name="safe_green">#4CAF50</color>
+
+    <color name="red">#D51414</color>
+    <color name="green">#8BC34A</color>
+
+    <color name="rounded_button_blue">#1E88E5</color>
+</resources>

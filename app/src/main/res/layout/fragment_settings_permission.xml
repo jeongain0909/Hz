@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 상단 앱 바 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/top_app_bar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:id="@+id/image_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:contentDescription="뒤로가기"
+                android:padding="12dp"
+                android:src="@drawable/back"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/black" />
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:text="권한 설정"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 마이크 권한 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="마이크 권한"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_mic_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="거부됨"
+                android:textColor="@color/red"
+                android:layout_marginEnd="16dp" />
+
+            <Button
+                android:id="@+id/btn_request_mic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="요청"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:textSize="12sp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp" />
+        </LinearLayout>
+
+        <!-- 알림 권한 (Android 13+) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="알림 권한"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_notification_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="거부됨"
+                android:textColor="@color/red"
+                android:layout_marginEnd="16dp" />
+
+            <Button
+                android:id="@+id/btn_request_notification"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="요청"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:textSize="12sp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp" />
+        </LinearLayout>
+
+        <!-- 위치 권한 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="위치 권한"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_location_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="거부됨"
+                android:textColor="@color/red"
+                android:layout_marginEnd="16dp" />
+
+            <Button
+                android:id="@+id/btn_request_location"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="요청"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:textSize="12sp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp" />
+        </LinearLayout>
+
+        <!-- SMS 권한 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SMS 권한"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_sms_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="거부됨"
+                android:textColor="@color/red"
+                android:layout_marginEnd="16dp" />
+
+            <Button
+                android:id="@+id/btn_request_sms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="요청"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:textSize="12sp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp" />
+        </LinearLayout>
+
+        <!-- 전화 권한 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="전화 권한"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_call_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="거부됨"
+                android:textColor="@color/red"
+                android:layout_marginEnd="16dp" />
+
+            <Button
+                android:id="@+id/btn_request_call"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="요청"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:textSize="12sp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp" />
+        </LinearLayout>
+
+        <!-- 포그라운드 서비스 권한 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="포그라운드 서비스"
+                android:fontFamily="@font/ltkaraoke_semibold"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_foreground_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="거부됨"
+                android:textColor="@color/red"
+                android:layout_marginEnd="16dp" />
+
+            <Button
+                android:id="@+id/btn_request_foreground"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="요청"
+                android:fontFamily="@font/ltkaraoke_light"
+                android:textSize="12sp"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp" />
+        </LinearLayout>
+
+        <!-- 권한 설명 텍스트 -->
+        <TextView
+            android:id="@+id/tv_permission_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="※ 위험 감지 시 보호자에게 위치 정보와 함께 SMS를 발송하기 위해\n위치 및 SMS 권한이 필요합니다."
+            android:fontFamily="@font/ltkaraoke_light"
+            android:textColor="#666666"
+            android:textSize="12sp"
+            android:lineSpacingExtra="4dp"
+            app:layout_constraintTop_toBottomOf="@+id/switch_auto_tts_l3" />
+
+    </LinearLayout>
+
+</ScrollView>

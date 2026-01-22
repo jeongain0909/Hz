@@ -1,0 +1,10 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="fragment_horizontal_margin">16dp</dimen>
+    <dimen name="fragment_vertical_margin">16dp</dimen>
+
+    <!-- ui/contact/helper/SwipeToDeleteCallback.kt 텍스트 사이즈 정의 -->
+    <dimen name="swipe_delete_width">120dp</dimen>
+    <dimen name="swipe_icon_margin">32dp</dimen>
+    <dimen name="swipe_text_size">16sp</dimen>
+</resources>

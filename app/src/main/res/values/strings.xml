@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Hz+</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome!"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <!-- 알림 채널 ID 정의 -->
+    <string name="default_notification_channel_id">rush_hz_plus_channel</string>
+    <!-- 사용자 지정 메시지 빈 메시지 경고 -->
+    <string name="message_empty_warning">메시지가 비어있습니다. 내용을 입력해주세요.</string>
+    <!-- 사용자 지정 메시지 기본 메시지 -->
+    <string name="default_emergency_message">위험 발생! 긴급 대피가 필요합니다.</string>
+    <string name="accessibility_service_description">
+        청각장애인을 위한 실시간 위험 소리 감지 및 알림 서비스입니다.
+        이 접근성 서비스를 활성화하면, 앱이 백그라운드에서도 위험 소리(경보음, 유리 깨지는 소리 등)를 감지할 수 있습니다.
+    </string>
+    <string name="start_monitoring">감지 시작</string>
+    <string name="stop_monitoring">감지 중지</string>
+</resources>
